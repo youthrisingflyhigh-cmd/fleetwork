@@ -12,7 +12,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261221d">
+<link rel="stylesheet" href="styles.css?v=20261221e">
 </head>
 <body>
 
@@ -43,8 +43,8 @@
 
 <footer class="site-footer" id="contact"></footer>
 
-<script src="config.js?v=20261221d"></script>
-<script src="site.js?v=20261221d"></script>
+<script src="config.js?v=20261221e"></script>
+<script src="site.js?v=20261221e"></script>
 <script>
 (function () {
   var $ = function (id) { return document.getElementById(id); };
@@ -65,11 +65,13 @@
       : SILHOUETTE;
     var num = p.num && p.num !== '—' ? '<span class="pcard-num">' + esc(p.num) + '</span>' : '';
     var divisions = p.divisions && p.divisions.length ? p.divisions.join(', ') : 'To be announced';
+    var ir = p.ir ? '<span class="ir-badge">IR</span>' : '';
     return '<article class="pcard">' +
-             '<div class="pcard-photo">' + photo + num + '<h3 class="pcard-name">' + esc(p.name) + '</h3></div>' +
+             '<div class="pcard-photo">' + photo + num + ir + '<h3 class="pcard-name">' + esc(p.name) + '</h3></div>' +
              '<dl class="pcard-bio">' +
                '<div><dt>Height</dt><dd>' + esc(p.ht) + '</dd></div>' +
                '<div><dt>' + (p.divisions && p.divisions.length > 1 ? 'Divisions' : 'Division') + '</dt><dd>' + esc(divisions) + '</dd></div>' +
+               (p.ir ? '<div><dt>Status</dt><dd class="ir-text">IR · ' + esc(p.ir) + '</dd></div>' : '') +
              '</dl>' +
            '</article>';
   }

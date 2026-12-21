@@ -77,7 +77,7 @@ const TEAM = {
     { photo: "ansley", num: "33", name: "Ansley", ht: `6'3"`, divisions: [] },
     { photo: "pat", num: "45", name: "Pat", ht: `6'5"`, divisions: [] },
     { num: "—", name: "Josh D", ht: `6'3"`, divisions: ["Menlo Division A"] },
-    { photo: "darrell", num: "24", name: "Darrell (Popp) Birton", ht: `5'11"`, divisions: ["Menlo Division A"] },
+    { photo: "darrell", num: "24", name: "Darrell (Popp) Birton", ht: `5'11"`, divisions: ["Menlo Division A"], ir: "Fractured right hand" },
     { photo: "jon", num: "27", name: "Jon Cadavos", ht: `5'10"`, divisions: ["Menlo Division A"] },
     // Stu: height and division(s) still to be added.
     { photo: "stu", num: "31", name: "Stu", ht: `6'7"`, divisions: ["Menlo Division A", "Majestic D1 Division"] },
