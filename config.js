@@ -70,7 +70,7 @@ const TEAM = {
     // Sage's #23 is confirmed by his real jersey — same number as Matt Mcandrews.
     // Flagging the duplicate rather than picking one to change; let me know if it should.
     { photo: "sage", num: "23", name: "Sage", ht: `6'5"`, divisions: ["Menlo Division A"] },
-    { photo: "rizzo", num: "8", name: "Rizzo Dumlao", ht: `5'8"`, divisions: [] },
+    { photo: "rizzo", num: "8", name: "Rizzo Dumlao", ht: `5'8"`, divisions: ["Southbay Hoops 35+ Division"] },
     // Photo shows #23 on an alternate black jersey — kept the #15 already on file
     // since that's what was recorded earlier; flagged in case it should change.
     { photo: "dre", num: "15", name: "Andre Hayes", ht: `6'4"`, divisions: [] },
@@ -82,12 +82,12 @@ const TEAM = {
     // Stu: height and division(s) still to be added.
     { photo: "stu", num: "31", name: "Stu", ht: `6'7"`, divisions: ["Menlo Division A", "Majestic D1 Division"] },
     { photo: "zack", num: "38", name: "Zack", ht: `6'2"`, divisions: [], out: "Sitting out this season" },
-    { num: "77", name: "Jesse", ht: `6'2"`, divisions: [] },
-    { num: "2", name: "Ed", ht: `5'7"`, divisions: [] },
-    { num: "10", name: "Tuan", ht: `5'10"`, divisions: [] },
+    { num: "77", name: "Jesse", ht: `6'2"`, divisions: ["Southbay Hoops 35+ Division"] },
+    { num: "2", name: "Ed", ht: `5'7"`, divisions: ["Southbay Hoops 35+ Division"] },
+    { num: "10", name: "Tuan", ht: `5'10"`, divisions: ["Southbay Hoops 35+ Division"] },
     { num: "9", name: "Janssen", ht: `5'11"`, divisions: [] },
-    { num: "24", name: "Ray", ht: `5'10"`, divisions: [] },
-    { num: "23", name: "Daniel", ht: `5'8"`, divisions: [] }
+    { num: "24", name: "Ray", ht: `5'10"`, divisions: ["Southbay Hoops 35+ Division"] },
+    { num: "23", name: "Daniel", ht: `5'8"`, divisions: ["Southbay Hoops 35+ Division"] }
   ],
 
   // Phrases for the scrolling banner under the hero.
