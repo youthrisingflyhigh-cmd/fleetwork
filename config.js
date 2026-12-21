@@ -80,7 +80,7 @@ const TEAM = {
     { photo: "darrell", num: "24", name: "Darrell (Popp) Birton", ht: `5'11"`, divisions: ["Menlo Division A"] },
     { photo: "jon", num: "27", name: "Jon Cadavos", ht: `5'10"`, divisions: ["Menlo Division A"] },
     // Stu: height and division(s) still to be added.
-    { photo: "stu", num: "31", name: "Stu", ht: "—", divisions: [] },
+    { photo: "stu", num: "31", name: "Stu", ht: "—", divisions: ["Menlo Division A", "Majestic D1 Division"] },
     { photo: "zack", num: "38", name: "Zack", ht: `6'2"`, divisions: [] },
     { num: "77", name: "Jesse", ht: `6'2"`, divisions: [] },
     { num: "2", name: "Ed", ht: `5'7"`, divisions: [] },
