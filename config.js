@@ -63,20 +63,20 @@ const TEAM = {
     { photo: "jan", num: "42", name: "Jan Van der Kooij", ht: `6'7"`, divisions: ["Menlo Division A"] },
     // Real jersey shows #41 — added since he had no number on record yet.
     { photo: "terence", num: "41", name: "Terence Pellum", ht: `6'7"`, divisions: ["Menlo Division A"] },
-    { photo: "matt", num: "23", name: "Matt Mcandrews", ht: `6'0"`, divisions: ["Menlo Division A"] },
-    { photo: "jc", num: "20", name: "JC", ht: `6'1"`, divisions: ["Menlo Division A"] },
-    { photo: "destry", num: "—", name: "Destry", ht: `6'2"`, divisions: ["Menlo Division A"] },
+    { photo: "matt", num: "23", name: "Matt Mcandrews", ht: `6'0"`, divisions: ["Menlo Division A", "Majestic D1 Division"] },
+    { photo: "jc", num: "20", name: "JC", ht: `6'1"`, divisions: ["Menlo Division A", "Majestic D1 Division", "Southbay Hoops 35+ Division"] },
+    { photo: "destry", num: "—", name: "Destry", ht: `6'2"`, divisions: ["Menlo Division A", "Majestic D1 Division"] },
     // Sage's #23 is confirmed by his real jersey — same number as Matt Mcandrews.
     // Flagging the duplicate rather than picking one to change; let me know if it should.
-    { photo: "sage", num: "23", name: "Sage", ht: `6'5"`, divisions: ["Menlo Division A"] },
+    { photo: "sage", num: "23", name: "Sage", ht: `6'5"`, divisions: ["Majestic D1 Division"] },
     { photo: "rizzo", num: "8", name: "Rizzo Dumlao", ht: `5'8"`, divisions: ["Southbay Hoops 35+ Division"] },
     // Photo shows #23 on an alternate black jersey — kept the #15 already on file
     // since that's what was recorded earlier; flagged in case it should change.
     { photo: "dre", num: "15", name: "Andre Hayes", ht: `6'4"`, divisions: ["Southbay Hoops 35+ Division"] },
-    { photo: "ansley", num: "33", name: "Ansley", ht: `6'3"`, divisions: [] },
+    { photo: "ansley", num: "33", name: "Ansley", ht: `6'3"`, divisions: ["Majestic D1 Division"] },
     { photo: "pat", num: "45", name: "Pat", ht: `6'5"`, divisions: [] },
     { num: "—", name: "Josh D", ht: `6'3"`, divisions: ["Majestic D1 Division", "Southbay Hoops 35+ Division"] },
-    { photo: "darrell", num: "24", name: "Darrell (Popp) Birton", ht: `5'11"`, divisions: ["Menlo Division A"], ir: "Fractured right hand" },
+    { photo: "darrell", num: "24", name: "Darrell (Popp) Birton", ht: `5'11"`, divisions: ["Menlo Division A", "Majestic D1 Division"], ir: "Fractured right hand" },
     { photo: "jon", num: "27", name: "Jon Cadavos", ht: `5'10"`, divisions: ["Menlo Division A"] },
     // Stu: height and division(s) still to be added.
     { photo: "stu", num: "31", name: "Stu", ht: `6'7"`, divisions: ["Menlo Division A", "Majestic D1 Division"] },
