@@ -12,7 +12,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261221b">
+<link rel="stylesheet" href="styles.css?v=20261221c">
 </head>
 <body>
 
@@ -29,7 +29,7 @@
 
   <section class="players" style="padding-top:36px">
     <div class="wrap">
-      <div class="player-grid" id="playerGrid"></div>
+      <div id="playerGroups"></div>
     </div>
   </section>
 
@@ -43,8 +43,8 @@
 
 <footer class="site-footer" id="contact"></footer>
 
-<script src="config.js?v=20261221b"></script>
-<script src="site.js?v=20261221b"></script>
+<script src="config.js?v=20261221c"></script>
+<script src="site.js?v=20261221c"></script>
 <script>
 (function () {
   var $ = function (id) { return document.getElementById(id); };
@@ -65,23 +65,45 @@
       : SILHOUETTE;
     var num = p.num && p.num !== '—' ? '<span class="pcard-num">' + esc(p.num) + '</span>' : '';
     var divisions = p.divisions && p.divisions.length ? p.divisions.join(', ') : 'To be announced';
-    return '<article class="pcard">' +
-             '<div class="pcard-photo">' + photo + num + '<h3 class="pcard-name">' + esc(p.name) + '</h3></div>' +
+    var ir = p.ir ? '<span class="ir-badge">IR</span>' : '';
+    return '<article class="pcard' + (p.ir ? ' is-ir' : '') + '">' +
+             '<div class="pcard-photo">' + photo + num + ir + '<h3 class="pcard-name">' + esc(p.name) + '</h3></div>' +
              '<dl class="pcard-bio">' +
                '<div><dt>Height</dt><dd>' + esc(p.ht) + '</dd></div>' +
                '<div><dt>' + (p.divisions && p.divisions.length > 1 ? 'Divisions' : 'Division') + '</dt><dd>' + esc(divisions) + '</dd></div>' +
+               (p.ir ? '<div><dt>Status</dt><dd class="ir-text">' + esc(p.ir) + '</dd></div>' : '') +
              '</dl>' +
            '</article>';
   }
 
   var current = 'All';
+  // Players are listed under each division they play in (so a player can appear more than once).
+  // Injured players (ir set) are pulled out into an "Injured reserve" list at the bottom.
+  function group(title, players, extraClass) {
+    if (!players.length) return '';
+    return '<section class="div-group' + (extraClass ? ' ' + extraClass : '') + '">' +
+             '<h2 class="div-title">' + esc(title) + ' <span class="div-count">' + players.length + '</span></h2>' +
+             '<div class="player-grid">' + players.map(card).join('') + '</div>' +
+           '</section>';
+  }
   function render() {
-    var list = TEAM.roster.filter(function (p) {
-      return current === 'All' || (p.divisions || []).indexOf(current) !== -1;
-    });
-    $('playerGrid').innerHTML = list.map(card).join('');
-    $('rosterLede').textContent = list.length + (list.length === 1 ? ' player' : ' players') +
-      (current === 'All' ? ' on the Fleetwork roster.' : ' in ' + current + '.');
+    var healthy = TEAM.roster.filter(function (p) { return !p.ir; });
+    var injured = TEAM.roster.filter(function (p) { return p.ir; });
+    var names = current === 'All' ? TEAM.divisions.map(function (d) { return d.name; }) : [current];
+    var html = names.map(function (n) {
+      return group(n, healthy.filter(function (p) { return (p.divisions || []).indexOf(n) !== -1; }));
+    }).join('');
+    if (current === 'All') {
+      html += group('Not assigned yet', healthy.filter(function (p) { return !(p.divisions && p.divisions.length); }));
+    }
+    var irList = current === 'All' ? injured : injured.filter(function (p) { return (p.divisions || []).indexOf(current) !== -1; });
+    html += group('Injured reserve', irList, 'ir-group');
+    $('playerGroups').innerHTML = html;
+
+    var active = current === 'All' ? healthy.length : healthy.filter(function (p) { return (p.divisions || []).indexOf(current) !== -1; }).length;
+    $('rosterLede').textContent = active + (active === 1 ? ' active player' : ' active players') +
+      (current === 'All' ? ' on the Fleetwork roster' : ' in ' + current) +
+      (irList.length ? ' · ' + irList.length + ' on injured reserve.' : '.');
     Array.prototype.forEach.call($('chips').children, function (b) {
       b.setAttribute('aria-pressed', String(b.getAttribute('data-div') === current));
     });
