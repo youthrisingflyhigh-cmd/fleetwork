@@ -20,7 +20,7 @@ const TEAM = {
   divisions: [
     {
       name: "Menlo Division A",
-      record: "4–1",
+      record: "7–1",
       windowStart: "Oct 5",
       windowEnd: "Dec 7",
       playoffs: "Dec 14 & Dec 21",
@@ -30,30 +30,9 @@ const TEAM = {
         { date: "2026-10-26", time: "8:00 PM", opponent: "vs Blaze Force West", venue: "Menlo Park, Court 1", result: "W" },
         { date: "2026-11-02", time: "8:00 PM", opponent: "@ Fiddler Crabs", venue: "Menlo Park, Court 2", result: "W" },
         { date: "2026-11-09", time: "7:00 PM", opponent: "vs iOS3", venue: "Menlo Park, Court 2", result: "L" },
-        { date: "2026-11-16", time: "7:00 PM", opponent: "@ Bay Club Bros", venue: "Menlo Park, Court 2" },
-        { date: "2026-11-30", time: "7:00 PM", opponent: "vs Rim Reapers", venue: "Menlo Park, Court 2" },
-        { date: "2026-12-07", time: "8:00 PM", opponent: "@ Sapa Boys", venue: "Menlo Park, Court 1" }
-      ]
-    },
-    {
-      name: "Majestic D1 Division",
-      record: "2–2",
-      games: [
-        { date: "2026-10-25", time: "5:00 PM", opponent: "@ Out The Net", venue: "The Grove CC", result: "L" },
-        { date: "2026-11-01", time: "6:00 PM", opponent: "vs Lockdown Elite", venue: "The Grove CC", result: "W" },
-        { date: "2026-11-08", time: "5:00 PM", opponent: "@ Misfits 1", venue: "The Grove CC", result: "W" },
-        { date: "2026-11-15", time: "4:00 PM", opponent: "@ Out of Shape", venue: "The Grove CC" },
-        { date: "2026-11-22", time: "4:00 PM", opponent: "vs Calabreezees", venue: "The Grove CC" }
-      ]
-    },
-    {
-      name: "Southbay Hoops 35+ Division",
-      record: "1–4",
-      windowStart: "Sep 23",
-      windowEnd: "Nov 18",
-      playoffs: "Dec 2 & Dec 9",
-      games: [
-        { date: "2026-11-18", time: "8:00 PM", opponent: "vs AIM", venue: "Oak Grove Aux Gym" }
+        { date: "2026-11-16", time: "7:00 PM", opponent: "@ Bay Club Bros", venue: "Menlo Park, Court 2", result: "W" },
+        { date: "2026-11-30", time: "7:00 PM", opponent: "vs Rim Reapers", venue: "Menlo Park, Court 2", result: "W" },
+        { date: "2026-12-07", time: "8:00 PM", opponent: "@ Sapa Boys", venue: "Menlo Park, Court 1", result: "W" }
       ]
     }
   ],
@@ -63,37 +42,36 @@ const TEAM = {
   // points to a file directly in assets/ (e.g. "nick" -> assets/nick.jpg);
   // leave it off for a number-only avatar.
   roster: [
-    { photo: "nick", num: "22", name: "Nick Snyder", ht: `5'11"`, divisions: ["Menlo Division A", "Majestic D1 Division"] },
+    { photo: "nick", num: "22", name: "Nick Snyder", ht: `5'11"`, divisions: ["Menlo Division A"] },
     { photo: "masa", num: "—", name: "Masa", ht: `6'5"`, divisions: ["Menlo Division A"] },
     { photo: "jan", num: "42", name: "Jan Van der Kooij", ht: `6'7"`, divisions: ["Menlo Division A"] },
     // Real jersey shows #41 — added since he had no number on record yet.
     { photo: "terence", num: "41", name: "Terence Pellum", ht: `6'7"`, divisions: ["Menlo Division A"] },
-    { photo: "matt", num: "23", name: "Matt Mcandrews", ht: `6'0"`, divisions: ["Menlo Division A", "Majestic D1 Division"] },
+    { photo: "matt", num: "23", name: "Matt Mcandrews", ht: `6'0"`, divisions: ["Menlo Division A"] },
     { photo: "alex", num: "—", name: "Alex Manu", ht: `6'0"`, divisions: ["Menlo Division A"] },
-    { photo: "jc", num: "20", name: "JC", ht: `6'1"`, divisions: ["Menlo Division A", "Majestic D1 Division", "Southbay Hoops 35+ Division"] },
-    { photo: "destry", num: "—", name: "Destry", ht: `6'2"`, divisions: ["Menlo Division A", "Majestic D1 Division"] },
+    { photo: "jc", num: "20", name: "JC", ht: `6'1"`, divisions: ["Menlo Division A"] },
+    { photo: "destry", num: "—", name: "Destry", ht: `6'2"`, divisions: ["Menlo Division A"] },
     // Sage's #23 is confirmed by his real jersey — same number as Matt Mcandrews.
     // Flagging the duplicate rather than picking one to change; let me know if it should.
-    { photo: "sage", num: "23", name: "Sage", ht: `6'5"`, divisions: ["Menlo Division A", "Majestic D1 Division"] },
-    { num: "—", name: "Sway", ht: `6'5"`, divisions: ["Menlo Division A"] },
-    { photo: "rizzo", num: "8", name: "Rizzo Dumlao", ht: `5'8"`, divisions: ["Majestic D1 Division", "Southbay Hoops 35+ Division"] },
+    { photo: "sage", num: "23", name: "Sage", ht: `6'5"`, divisions: ["Menlo Division A"] },
+    { photo: "rizzo", num: "8", name: "Rizzo Dumlao", ht: `5'8"`, divisions: [] },
     // Photo shows #23 on an alternate black jersey — kept the #15 already on file
     // since that's what was recorded earlier; flagged in case it should change.
-    { photo: "dre", num: "15", name: "Andre Hayes", ht: `6'4"`, divisions: ["Southbay Hoops 35+ Division", "Majestic D1 Division"] },
-    { photo: "ansley", num: "33", name: "Ansley", ht: `6'3"`, divisions: ["Majestic D1 Division"] },
-    { photo: "pat", num: "45", name: "Pat", ht: `6'5"`, divisions: ["Majestic D1 Division"] },
-    { num: "—", name: "Josh D", ht: `6'3"`, divisions: ["Menlo Division A", "Majestic D1 Division", "Southbay Hoops 35+ Division"] },
-    { photo: "darrell", num: "24", name: "Darrell (Popp) Birton", ht: `5'11"`, divisions: ["Menlo Division A", "Majestic D1 Division"] },
-    { photo: "jon", num: "27", name: "Jon Cadavos", ht: `5'10"`, divisions: ["Menlo Division A", "Majestic D1 Division"] },
+    { photo: "dre", num: "15", name: "Andre Hayes", ht: `6'4"`, divisions: [] },
+    { photo: "ansley", num: "33", name: "Ansley", ht: `6'3"`, divisions: [] },
+    { photo: "pat", num: "45", name: "Pat", ht: `6'5"`, divisions: [] },
+    { num: "—", name: "Josh D", ht: `6'3"`, divisions: ["Menlo Division A"] },
+    { photo: "darrell", num: "24", name: "Darrell (Popp) Birton", ht: `5'11"`, divisions: ["Menlo Division A"] },
+    { photo: "jon", num: "27", name: "Jon Cadavos", ht: `5'10"`, divisions: ["Menlo Division A"] },
     // Stu: height and division(s) still to be added.
     { photo: "stu", num: "31", name: "Stu", ht: "—", divisions: [] },
-    { photo: "zack", num: "38", name: "Zack", ht: `6'2"`, divisions: ["Southbay Hoops 35+ Division"] },
-    { num: "77", name: "Jesse", ht: `6'2"`, divisions: ["Southbay Hoops 35+ Division", "Majestic D1 Division"] },
-    { num: "2", name: "Ed", ht: `5'7"`, divisions: ["Southbay Hoops 35+ Division"] },
-    { num: "10", name: "Tuan", ht: `5'10"`, divisions: ["Southbay Hoops 35+ Division"] },
-    { num: "9", name: "Janssen", ht: `5'11"`, divisions: ["Southbay Hoops 35+ Division"] },
-    { num: "24", name: "Ray", ht: `5'10"`, divisions: ["Southbay Hoops 35+ Division"] },
-    { num: "23", name: "Daniel", ht: `5'7"`, divisions: ["Southbay Hoops 35+ Division"] }
+    { photo: "zack", num: "38", name: "Zack", ht: `6'2"`, divisions: [] },
+    { num: "77", name: "Jesse", ht: `6'2"`, divisions: [] },
+    { num: "2", name: "Ed", ht: `5'7"`, divisions: [] },
+    { num: "10", name: "Tuan", ht: `5'10"`, divisions: [] },
+    { num: "9", name: "Janssen", ht: `5'11"`, divisions: [] },
+    { num: "24", name: "Ray", ht: `5'10"`, divisions: [] },
+    { num: "23", name: "Daniel", ht: `5'8"`, divisions: [] }
   ],
 
   // Phrases for the scrolling banner under the hero.
