@@ -300,13 +300,6 @@ section.band::before{
 .pcard-bio div:last-child{ border-bottom: 0; }
 .pcard-bio dt{ color: var(--muted); font-weight: 500; }
 .pcard-bio dd{ font-weight: 600; line-height: 1.4; }
-.div-group{ margin-bottom: 64px; }
-.div-title{ font-family: var(--display); font-size: clamp(32px, 4vw, 48px); text-transform: uppercase; line-height: 1; margin: 0 0 22px; display: flex; align-items: baseline; gap: 14px; }
-.div-count{ font-family: var(--body); font-size: 16px; font-weight: 700; color: var(--muted); }
-.ir-group .div-title{ color: #FF5A5F; }
-.pcard.is-ir .pcard-photo img, .pcard.is-ir .pcard-photo svg{ filter: grayscale(1) brightness(.6); }
-.ir-badge{ position: absolute; z-index: 3; top: 12px; left: 12px; background: #DF0A11; color: #fff; font-family: var(--body); font-weight: 800; font-size: 13px; letter-spacing: 1.5px; padding: 5px 10px; }
-.ir-text{ color: #FF5A5F; }
 .staff-row{ display: flex; flex-wrap: wrap; gap: 20px; margin-top: 40px; }
 .staff-card{ background: var(--panel-2); border-left: 8px solid var(--orange); padding: 26px 40px 26px 28px; min-width: 260px; }
 .staff-role{ display: block; color: var(--muted); font-size: 14px; }
