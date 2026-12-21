@@ -64,7 +64,6 @@ const TEAM = {
     // Real jersey shows #41 — added since he had no number on record yet.
     { photo: "terence", num: "41", name: "Terence Pellum", ht: `6'7"`, divisions: ["Menlo Division A"] },
     { photo: "matt", num: "23", name: "Matt Mcandrews", ht: `6'0"`, divisions: ["Menlo Division A"] },
-    { photo: "alex", num: "—", name: "Alex Manu", ht: `6'0"`, divisions: ["Menlo Division A"] },
     { photo: "jc", num: "20", name: "JC", ht: `6'1"`, divisions: ["Menlo Division A"] },
     { photo: "destry", num: "—", name: "Destry", ht: `6'2"`, divisions: ["Menlo Division A"] },
     // Sage's #23 is confirmed by his real jersey — same number as Matt Mcandrews.
@@ -76,7 +75,7 @@ const TEAM = {
     { photo: "dre", num: "15", name: "Andre Hayes", ht: `6'4"`, divisions: ["Southbay Hoops 35+ Division"] },
     { photo: "ansley", num: "33", name: "Ansley", ht: `6'3"`, divisions: [] },
     { photo: "pat", num: "45", name: "Pat", ht: `6'5"`, divisions: [] },
-    { num: "—", name: "Josh D", ht: `6'3"`, divisions: ["Menlo Division A", "Southbay Hoops 35+ Division"] },
+    { num: "—", name: "Josh D", ht: `6'3"`, divisions: ["Majestic D1 Division", "Southbay Hoops 35+ Division"] },
     { photo: "darrell", num: "24", name: "Darrell (Popp) Birton", ht: `5'11"`, divisions: ["Menlo Division A"], ir: "Fractured right hand" },
     { photo: "jon", num: "27", name: "Jon Cadavos", ht: `5'10"`, divisions: ["Menlo Division A"] },
     // Stu: height and division(s) still to be added.
