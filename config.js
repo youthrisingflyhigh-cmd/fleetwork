@@ -34,6 +34,22 @@ const TEAM = {
         { date: "2026-11-30", time: "7:00 PM", opponent: "vs Rim Reapers", venue: "Menlo Park, Court 2", result: "W" },
         { date: "2026-12-07", time: "8:00 PM", opponent: "@ Sapa Boys", venue: "Menlo Park, Court 1", result: "W" }
       ]
+    },
+    {
+      name: "Majestic D1 Division",
+      record: "0–0",
+      note: "Winter 2027 · starts Jan 10",
+      windowStart: "Jan 10",
+      windowEnd: "TBA",
+      games: []
+    },
+    {
+      name: "Southbay Hoops 35+ Division",
+      record: "0–0",
+      note: "Winter 2027 · starts Jan 13",
+      windowStart: "Jan 13",
+      windowEnd: "TBA",
+      games: []
     }
   ],
 
