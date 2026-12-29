@@ -20,19 +20,20 @@ const TEAM = {
   divisions: [
     {
       name: "Menlo Division A",
-      record: "7–1",
+      record: "6–1",
+      note: "1st in the standings",
       windowStart: "Oct 5",
       windowEnd: "Dec 7",
       playoffs: "Dec 14 & Dec 21",
       games: [
         { date: "2026-10-05", time: "9:00 PM", opponent: "vs Any Given Monday", venue: "Menlo Park, Court 1", result: "W 56–44" },
-        { date: "2026-10-19", time: "7:00 PM", opponent: "@ Hometown Heroes", venue: "Menlo Park, Court 1", result: "W" },
-        { date: "2026-10-26", time: "8:00 PM", opponent: "vs Blaze Force West", venue: "Menlo Park, Court 1", result: "W" },
-        { date: "2026-11-02", time: "8:00 PM", opponent: "@ Fiddler Crabs", venue: "Menlo Park, Court 2", result: "W" },
-        { date: "2026-11-09", time: "7:00 PM", opponent: "vs iOS3", venue: "Menlo Park, Court 2", result: "L" },
-        { date: "2026-11-16", time: "7:00 PM", opponent: "@ Bay Club Bros", venue: "Menlo Park, Court 2", result: "W" },
-        { date: "2026-11-30", time: "7:00 PM", opponent: "vs Rim Reapers", venue: "Menlo Park, Court 2", result: "W" },
-        { date: "2026-12-07", time: "8:00 PM", opponent: "@ Sapa Boys", venue: "Menlo Park, Court 1", result: "W" }
+        { date: "2026-10-19", time: "7:00 PM", opponent: "@ Hometown Heroes", venue: "Menlo Park, Court 1", result: "W 92–64" },
+        { date: "2026-10-26", time: "8:00 PM", opponent: "vs Blaze Force West", venue: "Menlo Park, Court 1", result: "W 74–70" },
+        { date: "2026-11-02", time: "8:00 PM", opponent: "@ Fiddler Crabs", venue: "Menlo Park, Court 1", result: "W 69–48" },
+        { date: "2026-11-09", time: "7:00 PM", opponent: "vs iOS3", venue: "Menlo Park, Court 2", result: "L 62–68" },
+        { date: "2026-11-16", time: "7:00 PM", opponent: "@ Bay Club Bros", venue: "Menlo Park, Court 2", result: "No score" },
+        { date: "2026-11-30", time: "9:00 PM", opponent: "vs Rim Reapers", venue: "Menlo Park, Court 1", result: "W 92–86" },
+        { date: "2026-12-07", time: "9:00 PM", opponent: "@ Sapa Boys", venue: "Menlo Park, Court 1", result: "W 107–74" }
       ]
     },
     {
